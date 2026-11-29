@@ -78,7 +78,7 @@
     "url": "https://github.com/lirantal/boxdown.git"
   },
   "dependencies": {
-    "@devcontainers/cli": "0.89.0",
+    "@devcontainers/cli": "0.90.0",
     "jsonc-parser": "3.3.1"
   },
   "devDependencies": {
